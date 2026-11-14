@@ -29,7 +29,7 @@ O projeto foi construído utilizando exclusivamente a stack obrigatória da disc
 * **Filtro de Inscrições:** Alternância rápida entre a visualização completa ("Todas as Oficinas") e apenas as com "Inscrições Abertas".
 * **CRUD Completo:** Cadastro, consulta detalhada (com suporte a quebras de linha via `<pre>`), edição e exclusão protegida por janela modal do Bootstrap.
 * **Gerenciamento de Situação:** Alternância ágil entre abrir/encerrar inscrições diretamente pela tabela principal.
-* **Pesquisa por Título:** Busca sensível e flexível baseada no termo digitado pelo usuário.[cite: 1, 2]
+* **Pesquisa por Título:** Busca sensível e flexível baseada no termo digitado pelo usuário.
 
 ---
 
