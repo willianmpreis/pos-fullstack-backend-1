@@ -6,9 +6,9 @@ Repositório destinado ao versionamento das atividades, exercícios práticos e 
 
 ---
 
-## Avaliação 01 — Catálogo de Oficinas
+## Gerenciador de Notas de Texto
 
-> **Nota de escopo:** A estrutura, a arquitetura de arquivos e os recursos tecnológicos empregados neste projeto foram desenvolvidos em estrita conformidade com as especificações exigidas pelo documento oficial da avaliação e seguindo as melhores práticas apresentadas nas aulas da disciplina.
+> **Nota de escopo:** A estrutura, a arquitetura de arquivos e os recursos tecnológicos empregados neste projeto foram desenvolvidos em conformidade as práticas apresentadas nas aulas da disciplina.
 
 ---
 
@@ -18,18 +18,15 @@ O projeto foi construído utilizando exclusivamente a stack obrigatória da disc
 * Node.js
 * Express & Express Generator
 * Handlebars (para renderização de views no servidor)
-* Bootstrap (versão offline incorporada para estilização e componentes visuais)[cite: 2, 3]
+* Bootstrap (versão offline incorporada para estilização e componentes visuais)
 
 ---
 
 ## 🛠️ Funcionalidades Implementadas
 
 * **Catálogo em Memória:** Armazenamento estruturado em módulos utilizando objetos JavaScript assíncronos.
-* **Painel de Indicadores:** Cálculo dinâmico em tempo real de total de oficinas, abertas, encerradas e somatório de carga horária das ativas.
-* **Filtro de Inscrições:** Alternância rápida entre a visualização completa ("Todas as Oficinas") e apenas as com "Inscrições Abertas".
-* **CRUD Completo:** Cadastro, consulta detalhada (com suporte a quebras de linha via `<pre>`), edição e exclusão protegida por janela modal do Bootstrap.
-* **Gerenciamento de Situação:** Alternância ágil entre abrir/encerrar inscrições diretamente pela tabela principal.
-* **Pesquisa por Título:** Busca sensível e flexível baseada no termo digitado pelo usuário.[cite: 1, 2]
+* **CRUD Completo:** Cadastro, consulta, edição e exclusão protegida por janela modal do Bootstrap.
+* **Em construção:** Em breve.
 
 ---
 
@@ -47,8 +44,8 @@ Siga os passos abaixo para rodar a aplicação na sua máquina:
 git clone [https://github.com/willianmpreis/pos-fullstack-backend-1.git](https://github.com/willianmpreis/pos-fullstack-backend-1.git)
 cd pos-fullstack-backend-1
 
-# 2. Mude para a branch da Avaliação 01
-git checkout avaliacao-01
+# 2. Mude para a branch do projeto
+git checkout atividade-notas
 
 # 3. Instale as dependências
 npm install
