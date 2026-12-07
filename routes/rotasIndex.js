@@ -1,9 +1,11 @@
 var express = require('express');
 var router = express.Router();
+var controllerIndex = require('../controller/controllerIndex.js')
 
 /* GET home page. */
-router.get('/', function(req, res, next) {
-  res.render('index', { title: 'Express' });
-});
+router.get('/', controllerIndex.tela_principal);
+
+/* GET página sobre */
+router.get('/sobre', controllerIndex.sobre);
 
 module.exports = router;
