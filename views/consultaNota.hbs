@@ -1,10 +1,99 @@
-<h2>Consulta a Informações da Nota</h2>
-<br>
-<p><b>{{titulo}}</b></p>
-<p>{{texto}}</p>
-<p><b>Chave: </b>{{chave}}</p>
-<hr>
-<a class="btn btn-danger me-1 mb-3" href="/nota/deleta/{{chave}}">Deletar</a>
-<a class="btn btn-success me-1 mb-3" href="/nota/altera/{{chave}}">Alterar</a>
-<a class="btn btn-primary me-1 mb-3" href="/">Voltar</a>
+<h2 class="titulo">Consulta a Informações da Nota</h2>
+<br />
 
+{{#if this.versao}}
+    <p><b>{{titulo}}</b></p>
+  <p>{{texto}}</p>
+  <p><b>ID: </b>{{id}}</p>
+  <p><b>Importância: </b>{{importancia}}</p>
+  <hr />
+  <button
+    class="btn btn-danger"
+    data-bs-toggle="modal"
+    data-bs-target="#modalExclusao"
+  >Deletar</button>
+  <a href="/{{@root.versao}}/nota/altera/{{id}}"><button
+      class="btn btn-success"
+    >Alterar</button></a>
+  <br /><br /><br />
+  <a href="/{{@root.versao}}/">Voltar</a>
+  <div class="modal" tabindex="-1" id="modalExclusao">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title">Exclusão de Nota</h5>
+          <button
+            type="button"
+            class="btn-close"
+            data-bs-dismiss="modal"
+            aria-label="Close"
+          ></button>
+        </div>
+        <div class="modal-body">
+          <p>Deseja realmente excluir a nota "{{titulo}}"?</p>
+        </div>
+        <div class="modal-footer">
+          <a href="/{{@root.versao}}/nota/deleta/{{id}}"><button
+              type="button"
+              class="btn btn-danger"
+            >Excluir</button></a>
+          <button
+            type="button"
+            class="btn btn-secondary"
+            data-bs-dismiss="modal"
+            style="margin-top: 20px;"
+          >Cancela</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+{{else}}
+
+  <p><b>{{nota.titulo}}</b></p>
+  <p>{{texto}}</p>
+  <p><b>ID: </b>{{nota._id}}</p>
+  <p><b>Importância: </b>{{nota.importancia}}</p>
+  <hr />
+  <button
+    class="btn btn-danger"
+    data-bs-toggle="modal"
+    data-bs-target="#modalExclusao"
+  >Deletar</button>
+  <a href="/nota/altera/{{nota._id}}"><button
+      class="btn btn-success"
+    >Alterar</button></a>
+  <br /><br /><br />
+  <a href="/">Voltar</a>
+  <div class="modal" tabindex="-1" id="modalExclusao">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title">Exclusão de Nota</h5>
+          <button
+            type="button"
+            class="btn-close"
+            data-bs-dismiss="modal"
+            aria-label="Close"
+          ></button>
+        </div>
+        <div class="modal-body">
+          <p>Deseja realmente excluir a nota "{{nota.titulo}}"?</p>
+        </div>
+        <div class="modal-footer">
+          <a href="/nota/deleta/{{nota._id}}"><button
+              type="button"
+              class="btn btn-danger"
+            >Excluir</button></a>
+          <button
+            type="button"
+            class="btn btn-secondary"
+            data-bs-dismiss="modal"
+            style="margin-top: 20px;"
+          >Cancela</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+{{/if}}

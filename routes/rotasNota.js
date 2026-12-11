@@ -9,15 +9,18 @@ router.get('/cria', controllerNota.cria_get);
 router.post('/cria', controllerNota.cria_post);
 
 /* GET Consulta Nota. */
-router.get('/consulta/:chave_nota', controllerNota.consulta);
+router.get('/consulta/:id', controllerNota.consulta);
 
 /* GET Altera Nota. */
-router.get('/altera/:chave_nota', controllerNota.altera_get);
+router.get('/altera/:id', controllerNota.altera_get);
 
 /* POST Altera Nota. */
-router.post('/altera/:chave_nota', controllerNota.altera_post);
+router.post('/altera/:id', controllerNota.altera_post);
+
+router.get('/lida/:id', controllerNota.altera_status);
+router.get('/naolida/:id', controllerNota.altera_status);
 
 /* GET Exclui Nota. */
-router.get('/deleta/:chave_nota', controllerNota.deleta);
+router.get('/deleta/:id', controllerNota.deleta);
 
 module.exports = router;

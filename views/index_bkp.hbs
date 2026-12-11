@@ -1,0 +1,22 @@
+<table class="table table-hover align-middle mb-3">
+  <thead class="table-primary text-center">
+    <tr>
+      <th scope="col">Chave</th>
+      <th scope="col">Título</th>
+      <th scope="col">Alterar Status</th>
+    </tr>
+  </thead>
+  <tbody>
+    {{#each notas}}
+      <tr>
+        <td><strong>{{this.chave}}</strong></td>
+        <td><a href="/nota/consulta/{{this.chave}}"
+          >{{this.titulo}}</a>
+        </td>
+        <td class="text-center">
+          <a href="/nota/altera/{{this.chave}}">Lida</a>
+        </td>
+      </tr>
+    {{/each}}
+  </tbody>
+</table>

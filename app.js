@@ -1,3 +1,4 @@
+require('dotenv').config();
 var createError = require('http-errors');
 var express = require('express');
 var path = require('path');
@@ -6,6 +7,7 @@ var logger = require('morgan');
 
 var rotasIndex = require('./routes/rotasIndex');
 var rotasNota = require('./routes/rotasNota');
+var rotasMysql = require('./routes/rotasNotaMysql');
 
 var app = express();
 
@@ -21,6 +23,8 @@ app.use(express.static(path.join(__dirname, 'public')));
 
 app.use('/', rotasIndex);
 app.use('/nota', rotasNota);
+app.use('/v1/nota', rotasMysql);
+
 
 // catch 404 and forward to error handler
 app.use(function(req, res, next) {

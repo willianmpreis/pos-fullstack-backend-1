@@ -1,5 +1,5 @@
 // importação da classe Nota no arquivo "modelos.js"
-var Nota = require("./modelos.js");
+var Nota = require("./nota.js");
 
 const lista_notas = []; //será um vetor de objetos do tipo Nota
 
