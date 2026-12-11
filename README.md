@@ -45,10 +45,19 @@ git clone [https://github.com/willianmpreis/pos-fullstack-backend-1.git](https:/
 cd pos-fullstack-backend-1
 
 # 2. Mude para a branch do projeto
-git checkout atividade-notas
+git checkout banco_dados
 
-# 3. Instale as dependências
+# 3. Criar o arquivo 
+.env
+
+# 4. Configurar o banco Mysql em 
+model\server.js
+
+# 5. Executar modelo de dados
+node .\model\modelo.js
+
+# 6. Instale as dependências
 npm install
 
-# 4. Inicie a aplicação
+# 7. Inicie a aplicação
 npm start
