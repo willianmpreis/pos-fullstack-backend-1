@@ -11,6 +11,7 @@ Repositório destinado ao versionamento das atividades, exercícios práticos e 
 | Tipo | Entrega | Descrição | Branch / Acesso |
 | :--- | :--- | :--- | :--- |
 | **Avaliação** | Avaliação 01 | *Controle de oficinas* | [`avaliacao-01`](https://github.com/willianmpreis/pos-fullstack-backend-1/tree/avaliacao-01) |
+| **Avaliação** | Avaliação 02 | *Reserva de equipamentos* | [`avaliacao-02`](https://github.com/willianmpreis/pos-fullstack-backend-1/tree/avaliacao-02) |
 | **Atividade** | Atividade 01 | *[Em breve]* | `atividade-01` |
 
 ---
@@ -27,4 +28,4 @@ git clone [https://github.com/willianmpreis/pos-fullstack-backend-1.git](https:/
 git branch -a
 
 # 3. Acesse a branch da entrega desejada
-git checkout avaliacao-01
+git checkout avaliacao-02
