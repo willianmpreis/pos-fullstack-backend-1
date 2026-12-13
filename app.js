@@ -1,10 +1,13 @@
+require('dotenv').config();
 var createError = require('http-errors');
 var express = require('express');
 var path = require('path');
 var cookieParser = require('cookie-parser');
 var logger = require('morgan');
 
-var indexRouter = require('./routes/rotasIndex');
+var rotasIndex = require('./routes/rotasIndex');
+var rotasEquipamento = require('./routes/rotasEquipamento');
+var rotasReserva = require('./routes/rotasReserva');
 
 var app = express();
 
@@ -18,7 +21,9 @@ app.use(express.urlencoded({ extended: false }));
 app.use(cookieParser());
 app.use(express.static(path.join(__dirname, 'public')));
 
-app.use('/', indexRouter);
+app.use('/', rotasIndex);
+app.use('/equipamento', rotasEquipamento);
+app.use('/reserva', rotasReserva);
 
 // catch 404 and forward to error handler
 app.use(function(req, res, next) {
